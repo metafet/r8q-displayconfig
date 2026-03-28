@@ -1,0 +1,6 @@
+id=r8q_displayconfig
+name=Display Config
+version=v1.0
+versionCode=1
+author=mxanew
+description=Overlay /system/vendor/etc/displayconfig/*.xml to change diplay values.
