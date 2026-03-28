@@ -16,9 +16,9 @@
     </screenBrightnessMap>
     <screenBrightnessDefault>0.48235294</screenBrightnessDefault>
     <highBrightnessMode enabled="true">
-        <transitionPoint>0.52469136</transitionPoint>
+        <transitionPoint>0.43</transitionPoint>
         <minimumHdrPercentOfScreen>0.1</minimumHdrPercentOfScreen>
-        <minimumLux>8700</minimumLux>
+        <minimumLux>2000</minimumLux>
         <timing>
             <timeWindowSecs>1800</timeWindowSecs>
             <timeMaxSecs>300</timeMaxSecs>
